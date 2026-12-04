@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GENIUS ARENA — Régie</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="regie">
+  <aside class="regie-nav">
+    <div class="regie-logo">◆ GENIUS</div>
+    <button data-view="game" class="active">🎯 Manche en cours</button>
+    <button data-view="rounds">📚 Manches</button>
+    <button data-view="questions">📋 Questions</button>
+    <button data-view="teams">👥 Équipes</button>
+    <button data-view="ranking">🏆 Classement</button>
+    <div class="spacer"></div>
+    <button id="btn-sound" style="color:var(--gold)">🔊 Son activé</button>
+    <button id="btn-reset">🔄 Réinitialiser</button>
+  </aside>
+
+  <main class="regie-main" id="main"></main>
+
+  <aside class="regie-side">
+    <div class="section-title">Réponses en direct</div>
+    <div id="team-status"></div>
+  </aside>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/regie.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GENIUS ARENA — Écran public</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="public" id="app">
+    <div id="audio-unlock" style="position:absolute; bottom:20px; right:20px; z-index:9999; display:none;">
+  <button onclick="document.getElementById('audio-unlock').style.display='none'; initAudio();" style="padding:12px 24px; border-radius:99px; background:var(--gold); color:#000; font-weight:bold; font-size:16px; cursor:pointer; box-shadow:0 0 20px rgba(251,191,36,0.5);">
+    🔊 Activer le son de l'émission
+  </button>
+</div>
+  <div class="public-header">
+    <div class="public-logo">◆ GENIUS ARENA</div>
+    <div class="public-round" id="round-label">Salle d'attente</div>
+    <div class="public-timer-big" id="public-timer" style="display:none">--</div>
+  </div>
+  <div id="stage"></div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/audio.js"></script>
+<script src="/public.js"></script>
+</body>
+</html>

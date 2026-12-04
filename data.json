@@ -1,0 +1,125 @@
+{
+  "roomCode": "GENIUS",
+  "competition": {
+    "name": "GENIUS ARENA",
+    "subtitle": "Grande Finale",
+    "status": "playing"
+  },
+  "teams": [
+    {
+      "id": "t1",
+      "name": "Les Lumières",
+      "color": "#fbbf24",
+      "score": 215,
+      "scoresByRound": {
+        "r1": 30,
+        "r_1796224367833": 180
+      }
+    },
+    {
+      "id": "t2",
+      "name": "Les Éclairs",
+      "color": "#3b82f6",
+      "score": 260,
+      "scoresByRound": {
+        "r1": 160,
+        "r_1796224367833": 90
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "statement": "Quelle est la capitale de l'Australie ?",
+      "propositions": [
+        "ad",
+        "bvcv",
+        "xvfdb",
+        "bcvb"
+      ],
+      "correctIndex": 0,
+      "points": 10,
+      "duration": 30,
+      "speedRound": true,
+      "roundId": "r1",
+      "type": "qcm",
+      "correctText": ""
+    },
+    {
+      "id": "q4",
+      "statement": "Quel est le plus grand océan du monde ?",
+      "propositions": [],
+      "correctIndex": -1,
+      "points": 10,
+      "duration": 30,
+      "roundId": "r1",
+      "type": "text",
+      "correctText": "sonko",
+      "speedRound": false
+    },
+    {
+      "id": "q5",
+      "statement": "Combien de continents y a-t-il sur Terre ?",
+      "propositions": [],
+      "correctIndex": -1,
+      "points": 10,
+      "duration": 30,
+      "roundId": "r_1796224367833",
+      "type": "text",
+      "correctText": "6",
+      "speedRound": true
+    },
+    {
+      "id": "q_1796222134181",
+      "statement": "qui est Maurice",
+      "propositions": [
+        "sonko",
+        "je ne sais pas",
+        "simple etudiant",
+        "nada"
+      ],
+      "correctIndex": 2,
+      "points": 5,
+      "duration": 30,
+      "speedRound": true
+    },
+    {
+      "id": "q_1796223811816",
+      "roundId": "r1",
+      "type": "text",
+      "statement": "qui est néee en 2014 ?",
+      "propositions": [],
+      "correctIndex": -1,
+      "correctText": "9999",
+      "points": 10,
+      "duration": 30,
+      "speedRound": true
+    },
+    {
+      "id": "q_1796252693554",
+      "roundId": "r_1796224367833",
+      "type": "text",
+      "statement": "2*2=",
+      "propositions": [],
+      "correctIndex": -1,
+      "correctText": "4",
+      "points": 10,
+      "duration": 30,
+      "speedRound": true
+    }
+  ],
+  "rounds": [
+    {
+      "id": "r1",
+      "name": "Manche 1 : Culture Générale",
+      "description": "Les bases de la culture générale.",
+      "image": ""
+    },
+    {
+      "id": "r_1796224367833",
+      "name": "Rapidité",
+      "description": "le plus rapide clique",
+      "image": ""
+    }
+  ]
+}
